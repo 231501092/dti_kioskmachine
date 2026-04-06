@@ -1,0 +1,1 @@
+this is the basic ui/ux version based on the scale and ratio of mobile phone to kiosk machine 

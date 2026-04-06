@@ -1,0 +1,35 @@
+[
+  {
+    "name": "REC MART",
+    "slug": "rec-mart",
+    "tagline": "Essentials",
+    "category": "Groceries & Essentials",
+    "isOpen": true,
+    "waitTime": 5
+  },
+  {
+    "name": "REC CAFE",
+    "slug": "rec-cafe",
+    "tagline": "Dine-in & Takeaway",
+    "category": "Meals & Beverages",
+    "isOpen": true,
+    "waitTime": 10
+  },
+  {
+    "name": "REC HUT",
+    "slug": "rec-hut",
+    "tagline": "Snacks & Fast Food",
+    "category": "Snacks & Fast Food",
+    "isOpen": true,
+    "waitTime": 7
+  },
+  {
+    "name": "REC COFFEE SHOP",
+    "slug": "rec-coffee-shop",
+    "tagline": "Brews & Beverages",
+    "category": "Coffee & Drinks",
+    "isOpen": true,
+    "waitTime": 5
+  }
+]
+

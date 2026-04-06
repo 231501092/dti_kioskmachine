@@ -1,0 +1,80 @@
+.shopTiles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shopTile {
+  width: 100%;
+  height: 160px;
+  border: none;
+  border-radius: var(--radius);
+  padding: 18px;
+  cursor: pointer;
+  text-align: left;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.shopTile:hover {
+  transform: scale(1.02);
+  filter: brightness(1.04);
+}
+
+.shopGhost {
+  position: absolute;
+  right: -10px;
+  top: 10px;
+  font-size: 88px;
+  opacity: 0.08;
+}
+
+.shopName {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.shopBottomRow {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.shopTagline {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.shopArrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.shopFooter {
+  margin-top: 14px;
+  text-align: center;
+  color: var(--text-light);
+  font-size: 12px;
+}
+

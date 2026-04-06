@@ -1,0 +1,8 @@
+cd rec-quick-commerce/server
+npm run dev
+
+cd rec-quick-commerce/server
+node seed/seedDB.js
+
+cd rec-quick-commerce/client
+npm run dev

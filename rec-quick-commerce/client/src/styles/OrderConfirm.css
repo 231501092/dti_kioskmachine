@@ -1,0 +1,266 @@
+.orderConfirm {
+  background: var(--bg);
+  min-height: 100svh;
+}
+
+.successBanner {
+  background: var(--accent-green);
+  color: #fff;
+  padding: 40px 20px 24px;
+  text-align: center;
+}
+
+.checkCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  font-weight: 900;
+  margin: 0 auto 14px;
+}
+
+.successTitle {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.orderIdPill {
+  margin: 10px auto 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: 900;
+}
+
+.copyBtn {
+  border: none;
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.pickupBox {
+  background: var(--accent-amber);
+  border: 1px solid #f1d888;
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.pickupTitle {
+  font-weight: 900;
+}
+
+.pickupSub {
+  margin-top: 4px;
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.receipt {
+  position: relative;
+  border: 2px dashed var(--border);
+  padding: 18px;
+  background: #fff;
+}
+
+.paidWatermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  font-weight: 900;
+  color: var(--accent-green);
+  opacity: 0.12;
+  transform: rotate(-20deg);
+  pointer-events: none;
+}
+
+.receiptHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.receiptBrand {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-weight: 900;
+}
+
+.receiptLogo {
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.receiptShop {
+  font-weight: 900;
+}
+
+.receiptType {
+  color: var(--text-secondary);
+  font-weight: 800;
+}
+
+.receiptDate {
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.receiptItems {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.receiptItemRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.receiptItemName {
+  color: var(--text-primary);
+}
+
+.receiptItemPrice {
+  color: var(--text-primary);
+}
+
+.receiptDivider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.receiptTotalRow {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 900;
+}
+
+.receiptTotalValue {
+  color: var(--primary);
+}
+
+.paidPill {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(29, 185, 84, 0.15);
+  color: var(--accent-green-dark);
+  border: 1px solid rgba(29, 185, 84, 0.3);
+  font-weight: 900;
+}
+
+.rateWrap {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.rateTitle {
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.starRow {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.star {
+  border: none;
+  background: transparent;
+  font-size: 26px;
+  cursor: pointer;
+  color: #d7d7d7;
+}
+
+.starOn {
+  color: #ffb300;
+}
+
+.actionRow {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dlBtn {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 14px;
+  text-align: center;
+  font-weight: 900;
+  background: #fff;
+}
+
+.againBtn {
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 14px;
+  text-align: center;
+  font-weight: 900;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.bottomNav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-width: 430px;
+  margin: 0 auto;
+  background: #fff;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 10px 6px;
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-secondary);
+  font-weight: 800;
+}
+
+.navActive {
+  color: var(--primary);
+}
+
+.navIcon {
+  font-size: 20px;
+}
+
+.navLbl {
+  font-size: 10px;
+}
+
